@@ -85,6 +85,17 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--text)
 .benefit h3{font-size:.82rem;color:var(--dark);margin-bottom:3px;font-weight:700}
 .benefit p{font-size:.72rem;color:var(--text);opacity:.65;line-height:1.4}
 
+/* GALLERY */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;padding:0 24px 48px;max-width:1000px;margin:0 auto}
+.gallery-card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,.05);border:1px solid rgba(0,0,0,.04);transition:all .35s}
+.gallery-card:hover{transform:translateY(-6px);box-shadow:0 12px 36px rgba(139,94,131,.12)}
+.gallery-img-wrap{width:100%;aspect-ratio:1/1;overflow:hidden}
+.gallery-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.gallery-card:hover .gallery-img-wrap img{transform:scale(1.05)}
+.gallery-info{padding:18px 20px 22px}
+.gallery-info h3{font-size:1rem;font-weight:700;color:var(--dark);margin-bottom:6px}
+.gallery-info p{font-size:.84rem;color:var(--text);opacity:.75;line-height:1.5}
+
 /* PRODUCTS */
 .products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:0 24px 48px;max-width:1000px;margin:0 auto}
 .product-card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,.05);transition:all .35s;cursor:pointer;position:relative;border:2px solid transparent}
@@ -197,6 +208,7 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--text)
 }
 @media(max-width:500px){
   .products-grid{grid-template-columns:1fr;gap:16px;padding:0 16px 48px;max-width:360px}
+  .gallery{grid-template-columns:1fr;gap:16px;padding:0 16px 48px}
 }
 
 /* ANIMATIONS */
@@ -230,9 +242,9 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--text)
 <!-- HERO -->
 <section class="hero">
   <div class="hero-slider" id="heroSlider">
-    <div class="hero-slide"><img src="img/hero-1.png" alt="PRO LAB Soins Corps" loading="eager"></div>
-    <div class="hero-slide"><img src="img/hero-2.png" alt="PRO LAB Collection" loading="lazy"></div>
-    <div class="hero-slide"><img src="img/banner.png" alt="Glow au chaud avec PRO LAB" loading="lazy"></div>
+    <div class="hero-slide"><img src="img/slide-1.png" alt="PRO LAB Kojic Dipalmitate + HA" loading="eager"></div>
+    <div class="hero-slide"><img src="img/slide-2.png" alt="PRO LAB Collection Kojic, Arbutin, Céramide" loading="lazy"></div>
+    <div class="hero-slide"><img src="img/slide-3.png" alt="Glow au chaud avec PRO LAB" loading="lazy"></div>
   </div>
   <div class="hero-content">
     <span class="hero-tag">Soins Professionnels</span>
@@ -258,6 +270,29 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--text)
   <div class="benefit animate"><div class="benefit-icon">✨</div><h3>Teint Unifié</h3><p>Résultats visibles dès 2 semaines</p></div>
   <div class="benefit animate"><div class="benefit-icon">💧</div><h3>Hydratation 24h</h3><p>Nourrit et protège la peau</p></div>
   <div class="benefit animate"><div class="benefit-icon">🧴</div><h3>Grand Format</h3><p>500ml pour un usage quotidien</p></div>
+</div>
+
+<!-- GALLERY -->
+<div class="section-header">
+  <h2>La Gamme en Image</h2>
+  <div class="line"></div>
+  <p>Découvrez nos soins et leurs bienfaits sur la peau</p>
+</div>
+<div class="gallery">
+  <div class="gallery-card">
+    <div class="gallery-img-wrap"><img src="img/gallery-1.png" alt="Gamme complète PRO LAB" loading="lazy"></div>
+    <div class="gallery-info">
+      <h3>La Gamme Complète PRO LAB</h3>
+      <p>Kojic Dipalmitate + HA, Alpha Arbutin + Niacinamide et Ceramide Repair : trois formules complémentaires pour unifier, éclaircir et renforcer la barrière cutanée.</p>
+    </div>
+  </div>
+  <div class="gallery-card">
+    <div class="gallery-img-wrap"><img src="img/gallery-2.png" alt="Application Alpha Arbutin + Niacinamide" loading="lazy"></div>
+    <div class="gallery-info">
+      <h3>Alpha Arbutin + Niacinamide</h3>
+      <p>Une formule brightening qui s'applique en douceur pour un teint éclatant, une peau hydratée et visiblement plus lumineuse dès les premières utilisations.</p>
+    </div>
+  </div>
 </div>
 
 <!-- PRODUCTS -->
