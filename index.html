@@ -413,6 +413,8 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--text)
 </footer>
 
 <script>
+const IMG_BASE_URL = "https://raw.githubusercontent.com/bada225/Pro-labs/master/";
+
 const products = [
   {
     id: "kojic",
@@ -567,7 +569,7 @@ function submitOrder(e) {
   let i = 1;
   for (const [id,q] of Object.entries(cart)) {
     const p = products.find(x => x.id === id);
-    if (p) { msg += `  ${i}. ${p.name} × ${q}\n`; i++; }
+    if (p) { msg += `  ${i}. ${p.name} × ${q}\n     📸 ${IMG_BASE_URL}${p.img}\n`; i++; }
   }
   msg += `\n💰 *Récap :*\n  ${qty} × 13 000 = ${subtotal.toLocaleString('fr-FR')} FCFA\n  ${dl}\n`;
   msg += `\n💵 *Total : ${total.toLocaleString('fr-FR')} FCFA*`;
